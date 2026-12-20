@@ -1,0 +1,100 @@
+/* global styles */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* home page */
+nav {
+    width: 80%;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    box-sizing: border-box;
+    font-size: 24px;
+}
+
+.name {
+    margin-right: auto;
+    font-size: 1.25rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: gray;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.name:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+}
+
+main {
+    width: 75%;
+    margin-inline: auto;
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .name {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 0.5rem 2rem;
+    }
+}
+
+/* projects */
+
+/* pensieve */
+.pensieve-sidebar ul {
+    padding: 0;
+    margin: 0;
+}
+
+.pensieve-sidebar li {
+    margin-bottom: 0.5rem;
+}
+
+.pensieve-sidebar a {
+    color: gray;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.pensieve-sidebar a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 2rem;
+    color: gray;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+/* reviews */
+
+/* about me page */
